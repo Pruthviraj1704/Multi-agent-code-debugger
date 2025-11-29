@@ -1,0 +1,18 @@
+# LangChain ecosystem
+langchain==1.1.0
+langchain-core==1.1.0
+langchain-community==0.4.1
+langchain-groq==1.1.0
+
+# LangGraph for agent workflows
+langgraph==1.0.4
+
+# LangSmith for observability
+langsmith==0.4.48
+
+# UI
+streamlit>=1.38.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0

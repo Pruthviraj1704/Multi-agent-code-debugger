@@ -1,0 +1,53 @@
+[
+    {
+      "id": 1,
+      "active": true,
+      "value": "105"
+    },
+    {
+      "id": 2,
+      "active": false,
+      "value": "72"
+    },
+    {
+      "id": 3,
+      "active": true,
+      "value": "15"
+    },
+    {
+      "id": 4,
+      "active": true,
+      "value": "83"
+    },
+    {
+      "id": 5,
+      "active": true,
+      "value": "12"
+    },
+    {
+      "id": 6,
+      "active": "true", 
+      "value": "5" 
+    },
+    {
+      "id": 7,
+      "active": true,
+      "value": 20 
+    },
+    {
+      "id": 8,
+      "active": false,
+      "value": "0"
+    },
+    {
+      "id": 9,
+      "active": true,
+      "value": "90"  
+    },
+    {
+      "id": 10,
+      "active": true,
+      "value": "30"
+    }
+  ]
+  
